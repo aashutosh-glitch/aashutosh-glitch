@@ -71,7 +71,7 @@
     </td>
     <td width="35%" align="center" valign="middle">
       <img
-        src="https://raw.githubusercontent.com/aashutosh-glitch/aashutosh-glitch/main/assets/about.jpg"
+        src="https://raw.githubusercontent.com/aashutosh-glitch/aashutosh-glitch/main/assets/about-me.jpg"
         alt="About Aashutosh Chaudhary"
         width="100%"
       />
