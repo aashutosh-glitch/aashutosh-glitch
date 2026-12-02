@@ -115,11 +115,21 @@
 <!-- ─────────────────────────────  ACTIVITY GRAPH  ──────────────────────── -->
 <h2>📊 Activity Graph</h2>
 
-<img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=aashutosh-glitch&bg_color=00000000&title_color=3B82F6&color=6366F1&line=3B82F6&point=22D3EE&area=true&area_color=60A5FA&hide_border=true&custom_title=My%20Contribution%20Graph&radius=8"
-  alt="Contribution activity graph — aashutosh-glitch"
-  width="100%"
-/>
+<picture>
+  <source
+    media="(prefers-color-scheme: dark)"
+    srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aashutosh-glitch&bg_color=00000000&title_color=3B82F6&color=93C5FD&line=3B82F6&point=22D3EE&area=true&area_color=1E40AF&hide_border=true&radius=8&custom_title=Contribution%20Activity%20Graph"
+  />
+  <source
+    media="(prefers-color-scheme: light)"
+    srcset="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aashutosh-glitch&bg_color=00000000&title_color=1D4ED8&color=1E40AF&line=2563EB&point=0EA5E9&area=true&area_color=93C5FD&hide_border=true&radius=8&custom_title=Contribution%20Activity%20Graph"
+  />
+  <img
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=aashutosh-glitch&bg_color=00000000&title_color=3B82F6&color=93C5FD&line=3B82F6&point=22D3EE&area=true&area_color=1E40AF&hide_border=true&radius=8&custom_title=Contribution%20Activity%20Graph"
+    alt="Contribution activity graph — aashutosh-glitch"
+    width="100%"
+  />
+</picture>
 
 <br/><br/>
 
