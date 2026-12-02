@@ -1,5 +1,5 @@
 <!-- ══════════════════════════════════════════════════════════════════════
-     GitHub Profile README · Pink Premium Edition · Aashutosh Chaudhary
+     GitHub Profile README · Midnight Blue Edition · Aashutosh Chaudhary
      ══════════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
@@ -8,14 +8,14 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,60:EF93C4,100:F8BBD0&height=240&section=header&animation=twinkling&fontColor=ffffff&fontSize=45"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=240&section=header&animation=twinkling&fontColor=ffffff&fontSize=45"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=240&section=header&animation=twinkling&fontColor=ffffff&fontSize=45"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:DBEAFE,50:60A5FA,100:2563EB&height=240&section=header&animation=twinkling&fontColor=ffffff&fontSize=45"
   />
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,60:EF93C4,100:F8BBD0&height=240&section=header&fontColor=ffffff&fontSize=45"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1D4ED8,100:38BDF8&height=240&section=header&fontColor=ffffff&fontSize=45"
     alt="Profile banner — Aashutosh Chaudhary"
     width="100%"
   />
@@ -27,28 +27,28 @@
 <!-- ───────────────────────  ANIMATED TYPING TEXT  ─────────────────────── -->
 <a href="https://git.io/typing-svg">
   <img
-    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=FF69B4&center=true&vCenter=true&width=620&height=60&lines=Computer+Engineering+Student+%F0%9F%8E%93;Full-Stack+Developer+in+the+making+%F0%9F%92%BB;Building+things+for+the+web+%F0%9F%9A%80;Always+Learning+Something+New+%F0%9F%8C%B1"
+    src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=900&color=3B82F6&center=true&vCenter=true&width=620&height=60&lines=Computer+Engineering+Student+%F0%9F%8E%93;Full-Stack+Developer+in+the+making+%F0%9F%92%BB;Building+things+for+the+web+%F0%9F%9A%80;Always+Learning+Something+New+%F0%9F%A7%A0"
     alt="Typing SVG — Computer Engineering Student"
   />
 </a>
 
 <br/>
 
-<!-- ──────────────────────────  PINK GITHUB BADGES  ─────────────────────── -->
+<!-- ───────────────────────────  GITHUB BADGES  ─────────────────────────── -->
 <a href="https://github.com/aashutosh-glitch?tab=followers">
-  <img src="https://img.shields.io/github/followers/aashutosh-glitch?label=Followers&style=for-the-badge&color=FF69B4&labelColor=2D2D2D&logo=github&logoColor=FF69B4" alt="Followers" />
+  <img src="https://img.shields.io/github/followers/aashutosh-glitch?label=Followers&style=for-the-badge&color=3B82F6&labelColor=0F172A&logo=github&logoColor=60A5FA" alt="Followers" />
 </a>
 <a href="https://github.com/aashutosh-glitch?tab=repositories">
-  <img src="https://img.shields.io/github/stars/aashutosh-glitch?label=Stars&style=for-the-badge&color=EF93C4&labelColor=2D2D2D&logo=github&logoColor=EF93C4" alt="Stars" />
+  <img src="https://img.shields.io/github/stars/aashutosh-glitch?label=Stars&style=for-the-badge&color=6366F1&labelColor=0F172A&logo=github&logoColor=818CF8" alt="Stars" />
 </a>
 <a href="https://github.com/aashutosh-glitch">
-  <img src="https://komarev.com/ghpvc/?username=aashutosh-glitch&label=Profile%20Views&color=FF69B4&style=for-the-badge" alt="Profile views" />
+  <img src="https://komarev.com/ghpvc/?username=aashutosh-glitch&label=Profile%20Views&color=3B82F6&style=for-the-badge" alt="Profile views" />
 </a>
 
 <br/><br/>
 
 <!-- ────────────────────  ABOUT ME · 65% TEXT / 35% IMAGE  ──────────────── -->
-<h2>💗 About Me</h2>
+<h2>👨‍💻 About Me</h2>
 
 <table align="center" border="0" cellpadding="10" cellspacing="0" width="100%">
   <tr>
@@ -62,7 +62,7 @@
         <li>🔭 &nbsp;Currently building <strong>Bright Academy Exam Portal</strong></li>
         <li>🌱 &nbsp;Learning <strong>Data Structures &amp; Algorithms</strong></li>
         <li>💬 &nbsp;Ask me about <strong>JavaScript, web development &amp; problem solving</strong></li>
-        <li>📫 &nbsp;Reach me at <strong>toshaashu152@gmail.com</strong></li>
+        <li>📧 &nbsp;Reach me at <strong>toshaashu152@gmail.com</strong></li>
         <li>⚡ &nbsp;Fun fact: <strong>I turn algorithms into things you can actually see — my N-Queens solver visualises every step.</strong></li>
       </ul>
       <p>
@@ -102,10 +102,10 @@
 <br/><br/>
 
 <!-- ────────────────────────────────  STREAK  ───────────────────────────── -->
-<h2>🔥 GitHub Streak</h2>
+<h2>⚡ GitHub Streak</h2>
 
 <img
-  src="https://streak-stats.demolab.com?user=aashutosh-glitch&hide_border=true&background=00000000&stroke=FFB6C1&ring=FF69B4&fire=EF93C4&currStreakNum=FF69B4&currStreakLabel=FF69B4&sideNums=F8BBD0&sideLabels=F8BBD0&dates=F8BBD0&titleColor=FF69B4&card_width=560"
+  src="https://streak-stats.demolab.com?user=aashutosh-glitch&hide_border=true&background=00000000&stroke=1E40AF&ring=3B82F6&fire=22D3EE&currStreakNum=60A5FA&currStreakLabel=3B82F6&sideNums=93C5FD&sideLabels=93C5FD&dates=93C5FD&titleColor=3B82F6&card_width=560"
   alt="GitHub streak — aashutosh-glitch"
   width="100%"
 />
@@ -113,10 +113,10 @@
 <br/><br/>
 
 <!-- ─────────────────────────────  ACTIVITY GRAPH  ──────────────────────── -->
-<h2>📈 Activity Graph</h2>
+<h2>📊 Activity Graph</h2>
 
 <img
-  src="https://github-readme-activity-graph.vercel.app/graph?username=aashutosh-glitch&bg_color=00000000&title_color=FF69B4&color=EF93C4&line=FF69B4&point=FFB6C1&area=true&area_color=FFB6C1&hide_border=true&custom_title=My%20Contribution%20Graph&radius=8"
+  src="https://github-readme-activity-graph.vercel.app/graph?username=aashutosh-glitch&bg_color=00000000&title_color=3B82F6&color=6366F1&line=3B82F6&point=22D3EE&area=true&area_color=60A5FA&hide_border=true&custom_title=My%20Contribution%20Graph&radius=8"
   alt="Contribution activity graph — aashutosh-glitch"
   width="100%"
 />
@@ -146,28 +146,28 @@
 <br/><br/>
 
 <!-- ───────────────────────────────  CONNECT  ───────────────────────────── -->
-<h2>💌 Connect With Me</h2>
+<h2>🤝 Connect With Me</h2>
 
 <a href="https://github.com/aashutosh-glitch">
-  <img src="https://img.shields.io/badge/GitHub-aashutosh--glitch-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  <img src="https://img.shields.io/badge/GitHub-aashutosh--glitch-3B82F6?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
 <a href="https://linkedin.com/in/[YOUR_LINKEDIN]">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-FF69B4?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
 <a href="https://x.com/[YOUR_X]">
-  <img src="https://img.shields.io/badge/X-Follow-EF93C4?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+  <img src="https://img.shields.io/badge/X-Follow-0F172A?style=for-the-badge&logo=x&logoColor=white" alt="X" />
 </a>
 <a href="https://instagram.com/[YOUR_INSTAGRAM]">
-  <img src="https://img.shields.io/badge/Instagram-Follow-F8BBD0?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  <img src="https://img.shields.io/badge/Instagram-Follow-6366F1?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
 </a>
 <a href="https://tiktok.com/@[YOUR_TIKTOK]">
-  <img src="https://img.shields.io/badge/TikTok-Follow-FFB6C1?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
+  <img src="https://img.shields.io/badge/TikTok-Follow-0EA5E9?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" />
 </a>
 <a href="https://youtube.com/@[YOUR_YOUTUBE]">
-  <img src="https://img.shields.io/badge/YouTube-Subscribe-FF69B4?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" />
+  <img src="https://img.shields.io/badge/YouTube-Subscribe-38BDF8?style=for-the-badge&logo=youtube&logoColor=0F172A" alt="YouTube" />
 </a>
 <a href="mailto:toshaashu152@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Say%20Hi-EF93C4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <img src="https://img.shields.io/badge/Email-Say%20Hi-22D3EE?style=for-the-badge&logo=gmail&logoColor=0F172A" alt="Email" />
 </a>
 
 <br/><br/>
@@ -176,19 +176,19 @@
 <picture>
   <source
     media="(prefers-color-scheme: dark)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,60:EF93C4,100:F8BBD0&height=160&section=footer"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1D4ED8,100:0F172A&height=160&section=footer"
   />
   <source
     media="(prefers-color-scheme: light)"
-    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:F8BBD0,50:EF93C4,100:FF69B4&height=160&section=footer"
+    srcset="https://capsule-render.vercel.app/api?type=waving&color=0:2563EB,50:60A5FA,100:DBEAFE&height=160&section=footer"
   />
   <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:FF69B4,60:EF93C4,100:F8BBD0&height=160&section=footer"
+    src="https://capsule-render.vercel.app/api?type=waving&color=0:38BDF8,50:1D4ED8,100:0F172A&height=160&section=footer"
     alt="Footer"
     width="100%"
   />
 </picture>
 
-<p><sub>Made with 💖 by <strong>Aashutosh Chaudhary</strong> — thanks for stopping by!</sub></p>
+<p><sub>Made with ⚡ by <strong>Aashutosh Chaudhary</strong> — thanks for stopping by!</sub></p>
 
 </div>
