@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-labelledby="footTitle">
+  <title id="footTitle">Aashutosh Chaudhary — Kathmandu, Nepal</title>
+
+  <defs>
+    <linearGradient id="ftRule" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FF7A1A" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFB020" stop-opacity="0.85"/>
+      <stop offset="1" stop-color="#FF7A1A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="ftShimmer" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#FFD166" stop-opacity="0"/>
+      <stop offset="0.5" stop-color="#FFD166" stop-opacity="0.95"/>
+      <stop offset="1" stop-color="#FFD166" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="40" y="30" width="1120" height="1" fill="url(#ftRule)"/>
+  <rect x="-140" y="29.5" width="140" height="2" fill="url(#ftShimmer)">
+    <animateTransform attributeName="transform" type="translate" from="0 0" to="1400 0" dur="8s" repeatCount="indefinite"/>
+  </rect>
+
+  <text x="600" y="68" text-anchor="middle" font-family="Inter, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="5" fill="#E6EDF3">AASHUTOSH CHAUDHARY</text>
+
+  <text x="600" y="90" text-anchor="middle" font-family="SF Mono, 'Fira Code', Consolas, monospace" font-size="10.5" letter-spacing="2.4" fill="#8FA3B8">KATHMANDU, NEPAL &#183; BUILT WITH INTENT, SHIPPED WITH CARE</text>
+
+  <circle cx="600" cy="112" r="2.5" fill="#FF7A1A">
+    <animate attributeName="opacity" values="1;0.25;1" dur="4s" repeatCount="indefinite"/>
+  </circle>
+</svg>
