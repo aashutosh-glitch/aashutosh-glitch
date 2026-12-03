@@ -72,7 +72,7 @@
 ## Now
 
 - **Learning** — data structures and algorithms, one problem at a time
-- **Building** — an exam portal for a local academy, still in progress
+- **Building** — an exam portal for bright academy,aicambox still in progress
 - **Open to** — internships, open-source contributions and collaborations
 - **Based in** — Kathmandu, Nepal
 
