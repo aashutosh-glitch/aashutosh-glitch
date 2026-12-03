@@ -33,14 +33,10 @@
         then side projects that made the ideas click.
       </p>
       <p>
-        I like problems you can see. My N-Queens project animates the backtracking
-        search step by step, because a solver that silently returns an answer teaches
-        nobody anything. That habit — make the invisible visible — is the thread running
-        through everything here.
+        Current work: Building Bright Exam Portal
       </p>
       <p>
-        Right now I'm going deeper into data structures and algorithms, and getting
-        better at writing JavaScript that other people can read six months later.
+        also,Doing research at aicamreader.com
       </p>
     </td>
     <td width="38%" align="center" valign="middle">
