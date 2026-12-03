@@ -23,20 +23,38 @@
 <br/>
 
 ## About
+## About
 
 <table align="center" border="0" cellpadding="12" cellspacing="0" width="100%">
   <tr>
     <td width="62%" valign="top">
       <p>
-        I'm <strong>Aashutosh Chaudhary</strong>, a computer engineering student in
-        Kathmandu, Nepal. Most of what I know I learned by building: coursework first,
-        then side projects that made the ideas click.
+        I'm <strong>Aashutosh Chaudhary</strong>, a Computer Engineering 
+        student based in Kathmandu, Nepal, with an interest in software 
+        engineering, system architecture, and artificial intelligence.
       </p>
       <p>
-        Current work: Building Bright Exam Portal
+        I learn by building real-world solutions, exploring how systems 
+        work under the hood, and turning technical concepts into 
+        practical applications.
       </p>
       <p>
-        also,Doing research at aicamreader.com
+        <strong>Currently Building:</strong>
+        <a href="https://YOUR-BRIGHT-EXAM-PORTAL-URL">
+          Bright Exam Portal
+        </a> — a digital examination platform focused on secure, 
+        reliable, and scalable assessment management.
+      </p>
+      <p>
+        <strong>Research & Development:</strong>
+        <a href="https://aicamreader.com">
+          AI CamBox
+        </a> — exploring edge intelligence, AI-powered video analytics, 
+        computer vision, and real-time device-to-cloud integration.
+      </p>
+      <p>
+        My focus is on building meaningful technology with clean 
+        architecture, maintainable code, and long-term scalability.
       </p>
     </td>
     <td width="38%" align="center" valign="middle">
